@@ -1,0 +1,130 @@
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\TelegramBot.exe.config
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\TelegramBot.exe
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\TelegramBot.pdb
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\TelegramBot.xml
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\obj\Debug\TelegramBot.vbprojAssemblyReference.cache
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\obj\Debug\TelegramBot.Form1.resources
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\obj\Debug\TelegramBot.Resources.resources
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\obj\Debug\TelegramBot.vbproj.GenerateResource.cache
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\obj\Debug\TelegramBot.vbproj.CoreCompileInputs.cache
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\obj\Debug\TelegramBot.exe
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\obj\Debug\TelegramBot.xml
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\obj\Debug\TelegramBot.pdb
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\Newtonsoft.Json.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\Newtonsoft.Json.xml
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\obj\Debug\TelegramBot.vbproj.CopyComplete
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\obj\Debug\TelegramBot.frmWorkPeriodReport.resources
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\stdole.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\System.Data.SqlClient.dll
+C:\Users\beso2\source\repos\TelegramBot\TelegramBot\bin\Debug\System.Data.SqlClient.xml
+C:\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.exe.config
+C:\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.exe
+C:\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.pdb
+C:\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.xml
+C:\Users\beso2\Desktop\New folder (4)\TelegramBot\TelegramBot\obj\Debug\TelegramBot.vbprojAssemblyReference.cache
+C:\Users\beso2\Desktop\New folder (4)\TelegramBot\TelegramBot\obj\Debug\TelegramBot.Form1.resources
+C:\Users\beso2\Desktop\New folder (4)\TelegramBot\TelegramBot\obj\Debug\TelegramBot.frmWorkPeriodReport.resources
+C:\Users\beso2\Desktop\New folder (4)\TelegramBot\TelegramBot\obj\Debug\TelegramBot.Resources.resources
+C:\Users\beso2\Desktop\New folder (4)\TelegramBot\TelegramBot\obj\Debug\TelegramBot.vbproj.GenerateResource.cache
+C:\Users\beso2\Desktop\New folder (4)\TelegramBot\TelegramBot\obj\Debug\TelegramBot.vbproj.CoreCompileInputs.cache
+C:\Users\beso2\Desktop\New folder (4)\TelegramBot\TelegramBot\obj\Debug\TelegramBot.vbproj.CopyComplete
+C:\Users\beso2\Desktop\New folder (4)\TelegramBot\TelegramBot\obj\Debug\TelegramBot.exe
+C:\Users\beso2\Desktop\New folder (4)\TelegramBot\TelegramBot\obj\Debug\TelegramBot.xml
+C:\Users\beso2\Desktop\New folder (4)\TelegramBot\TelegramBot\obj\Debug\TelegramBot.pdb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TelegramBot.exe.config
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TelegramBot.exe
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TelegramBot.pdb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TelegramBot.xml
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.exe.config
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.exe
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.pdb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.exe.config
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.exe
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.pdb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TelegramBot\obj\Debug\TelegramBot.vbprojAssemblyReference.cache
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TelegramBot\obj\Debug\TelegramBot.Form1.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TelegramBot\obj\Debug\TelegramBot.frmWorkPeriodReport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TelegramBot\obj\Debug\TelegramBot.Resources.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TelegramBot\obj\Debug\TelegramBot.vbproj.GenerateResource.cache
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TelegramBot\obj\Debug\TelegramBot.vbproj.CoreCompileInputs.cache
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TelegramBot\obj\Debug\TelegramBot.vbproj.CopyComplete
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TelegramBot\obj\Debug\TelegramBot.exe
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TelegramBot\obj\Debug\TelegramBot.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TelegramBot\obj\Debug\TelegramBot.pdb
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.exe.config
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.exe
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.pdb
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TelegramBot.xml
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbprojAssemblyReference.cache
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.Form1.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.frmWorkPeriodReport.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.Resources.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbproj.GenerateResource.cache
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbproj.CoreCompileInputs.cache
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbproj.CopyComplete
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.exe
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.xml
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.pdb
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.exe.config
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.exe
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.pdb
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.xml
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.exe.config
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.exe
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.pdb
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.xml
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbprojAssemblyReference.cache
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.Form1.resources
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.frmWorkPeriodReport.resources
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.Resources.resources
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbproj.GenerateResource.cache
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbproj.CoreCompileInputs.cache
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbproj.CopyComplete
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.exe
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.xml
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.pdb
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.exe.config
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.exe
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.pdb
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.xml
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbprojAssemblyReference.cache
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.Form1.resources
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.frmWorkPeriodReport.resources
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.Resources.resources
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbproj.GenerateResource.cache
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbproj.CoreCompileInputs.cache
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbproj.CopyComplete
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.exe
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.xml
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.pdb
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.exe.config
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.exe
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.pdb
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\TelegramBot.xml
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbprojAssemblyReference.cache
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.Form1.resources
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.frmWorkPeriodReport.resources
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.Resources.resources
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbproj.GenerateResource.cache
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbproj.CoreCompileInputs.cache
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.vbproj.CopyComplete
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.exe
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.xml
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TelegramBot\obj\Debug\TelegramBot.pdb

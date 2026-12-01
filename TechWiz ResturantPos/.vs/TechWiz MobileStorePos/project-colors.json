@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "168e0615-3580-466c-90e5-5da57be8677b": {
+      "ProjectGuid": "168e0615-3580-466c-90e5-5da57be8677b",
+      "DisplayName": "TouchscreenRestaurantPOS",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}

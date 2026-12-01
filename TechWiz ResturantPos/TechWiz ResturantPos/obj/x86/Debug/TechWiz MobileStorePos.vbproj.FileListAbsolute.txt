@@ -1,0 +1,1262 @@
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptWorkPeriod.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRecipe.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptStockTransferInvoice.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptStockTransfer.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSEB.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSEBInvoice1.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSEBInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSEBInvoice.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSTAInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSKOTInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSHDInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSHD.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSHDInvoice.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSTAInvoice.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptCreditors.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptExpenses.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptMenuItems.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptGeneralDayBook.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptGeneralLedger.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptPurchase.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptPurchaseDayBook.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOS.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSFinalBillKOTInvoice.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSKOTInvoice.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptSupplierLedger.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptTrialBalance.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptVoucher.rpt
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptWorkPeriod.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRecipe.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptStockTransferInvoice.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptStockTransfer.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSEB.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSEBInvoice1.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSEBInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSEBInvoice.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSTAInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSKOTInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSHDInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSHD.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSHDInvoice.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSTAInvoice.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptCreditors.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptExpenses.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptMenuItems.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptGeneralDayBook.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptGeneralLedger.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptPurchase.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptPurchaseDayBook.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOS.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSFinalBillKOTInvoice.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptRestaurantPOSKOTInvoice.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptSupplierLedger.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptTrialBalance.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\rptVoucher.vb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\TechWiz MobileStorePos.exe.config
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\TechWiz MobileStorePos.exe
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\TechWiz MobileStorePos.pdb
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\TechWiz MobileStorePos.xml
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\CrystalDecisions.CrystalReports.Design.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\CrystalDecisions.VSDesigner.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\CrystalDecisions.Web.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\MetroSet UI.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.SqlServer.SqlEnum.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\System.Data.DataSetExtensions.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\System.Data.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\System.Deployment.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\System.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\System.Drawing.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\System.Management.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\System.Web.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\System.Web.Services.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\System.Windows.Forms.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\System.Xml.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\System.Xml.Linq.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\CRVsPackageLib.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\EnvDTE.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\VSLangProj.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\VsWebSite.Interop.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\EnvDTE80.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\AxShockwaveFlashObjects.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.SqlServer.Dmf.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.SqlServer.ServiceBrokerEnum.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.SqlServer.RegSvrEnum.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.VisualStudio.ProjectAggregator.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.VisualStudio.VSHelp.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\stdole.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.MSXML.dll
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.xml
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.Activaion.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.backupsetting.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.barcode.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.CategroryTempDiscount.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog12.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog11.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog10.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog9.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.FrmRefuse.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.discount_item.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRepairWizard.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.edit_qty_recive.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.Edit_transfare.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.Form1.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmAddFunds.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmAddFundsRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmadminloin.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmautoinsert.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmauto_pay.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmBackOffice.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog13.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog15.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog18.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog19.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmchat.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmcon.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog17.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomer.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomersExportImport.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmDatabase.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmDiscountControl.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmEmailSetting.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmExpenseType.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmFreeToppingsList.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmFrontOffice.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmHomeDelivery.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmInstallment_and_term_requests.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmMember.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmMember2.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberBalance.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberLedger.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberList.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberList2.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmMenuItem.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmMenuItemsExportImport.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPizza.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaMaster.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaPos.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaSize.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaToppings.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPOS.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPrintCard.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchaseEntry.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchase_Return.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRefundMoney.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRefundMoneyRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmReport2.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSKOTRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmrevers.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRPOSCard.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRPOSReport.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRPOSReport_CRViewer.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmSendBroadcastSMS.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmSetImei.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmSettings.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmSMSSetting.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmStockIn_StoreRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmStockOUT_StoreRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmStock_StoreRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmStock_Store.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog8.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog7.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog6.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog5.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmTablesList.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmToppingsList.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmUnit.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmWalletList.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmWalletType.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.ItemTempDiscount.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.notification_data.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.payes.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.payment.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.payment_search.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.PromoCode.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.qty_recive.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.recive_items.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.reportsvb.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmWorkPeriodReport.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmWorkPeriod_Del.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmOpenTickets.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog4.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog3.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog2.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog1.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmWorkPeriod.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRecipeRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRecipe.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmExpiredProductsRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmStockOUTRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmLowStockRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmStockInRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmStockTransferRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmStockTransfer.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSEBRecord_Unpaid.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmWarehouse.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmWarehouseType.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSEBRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmSplash.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCurrency.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmOpenTicketsRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmNotes1.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmDeliveryPersonRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmOthersSetting.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmNotesMaster.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCamera.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmChangeQty.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomersRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmEmployeeRegistration.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmEmployeesRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmKitchen_Section.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmChangeRate.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSHDRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSTARecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmAccountingReport.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmActivation.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmAvailableTables.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmCategory.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmChangePassword.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmItem.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmExpense.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantMaster.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmLogin.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmLogs.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmNotes.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmOption.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmSupplier.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmSupplierRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPayment.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPaymentRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPrinterSetting.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmProduct.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmProductRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchase.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchaseRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRegistration.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmReport.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSKOTFinalBillRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSReport.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmSqlServerSetting.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmSystemInfo.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmTable.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmVoucher.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.frmVoucherRecord.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.Resources.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.search.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz_MobileStorePos.transfare_Form.resources
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz MobileStorePos.vbproj.GenerateResource.cache
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz MobileStorePos.vbproj.CoreCompileInputs.cache
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz MobileStorePos.vbproj.CopyComplete
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz MobileStorePos.exe
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz MobileStorePos.xml
+C:\Users\beso2\Desktop\TouchscreenRestaurantPOS v3.8.2.0\TouchscreenRestaurantPOS\obj\x86\Debug\TechWiz MobileStorePos.pdb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptWorkPeriod.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRecipe.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptStockTransferInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptStockTransfer.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEB.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice1.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSTAInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHDInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHD.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHDInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSTAInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptCreditors.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptExpenses.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptMenuItems.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptGeneralDayBook.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptGeneralLedger.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptPurchase.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptPurchaseDayBook.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOS.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSFinalBillKOTInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptSupplierLedger.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptTrialBalance.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptVoucher.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptWorkPeriod.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRecipe.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptStockTransferInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptStockTransfer.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEB.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice1.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSTAInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHDInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHD.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHDInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSTAInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptCreditors.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptExpenses.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptMenuItems.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptGeneralDayBook.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptGeneralLedger.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptPurchase.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptPurchaseDayBook.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOS.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSFinalBillKOTInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptSupplierLedger.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptTrialBalance.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptVoucher.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TechWiz MobileStorePos.exe.config
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TechWiz MobileStorePos.exe
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TechWiz MobileStorePos.pdb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TechWiz MobileStorePos.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.CrystalReports.Design.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.VSDesigner.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.Web.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\MetroSet UI.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.SqlServer.SqlEnum.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Data.DataSetExtensions.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Data.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Deployment.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Drawing.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Management.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Web.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Web.Services.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Windows.Forms.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Xml.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Xml.Linq.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CRVsPackageLib.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\EnvDTE.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\VSLangProj.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\VsWebSite.Interop.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\EnvDTE80.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\AxShockwaveFlashObjects.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.SqlServer.Dmf.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.SqlServer.ServiceBrokerEnum.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.SqlServer.RegSvrEnum.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.ProjectAggregator.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.VSHelp.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\stdole.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.MSXML.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbprojAssemblyReference.cache
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Activaion.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.backupsetting.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.barcode.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.CategroryTempDiscount.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog12.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog11.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog10.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog9.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.FrmRefuse.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.discount_item.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRepairWizard.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.edit_qty_recive.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Edit_transfare.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Form1.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAddFunds.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAddFundsRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmadminloin.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmautoinsert.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmauto_pay.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmBackOffice.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog13.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog15.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog18.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog19.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmchat.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmcon.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog17.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomer.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomersExportImport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmDatabase.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmDiscountControl.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmEmailSetting.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmExpenseType.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmFreeToppingsList.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmFrontOffice.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmHomeDelivery.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmInstallment_and_term_requests.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMember.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMember2.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberBalance.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberLedger.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberList.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberList2.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMenuItem.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMenuItemsExportImport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizza.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaMaster.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaPos.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaSize.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaToppings.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPOS.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPrintCard.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchaseEntry.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchase_Return.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRefundMoney.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRefundMoneyRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmReport2.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSKOTRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmrevers.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRPOSCard.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRPOSReport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRPOSReport_CRViewer.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSendBroadcastSMS.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSetImei.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSettings.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSMSSetting.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockIn_StoreRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockOUT_StoreRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStock_StoreRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStock_Store.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog8.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog7.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog6.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog5.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmTablesList.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmToppingsList.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmUnit.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWalletList.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWalletType.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.ItemTempDiscount.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.notification_data.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.payes.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.payment.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.payment_search.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.PromoCode.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.qty_recive.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.recive_items.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.reportsvb.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWorkPeriodReport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWorkPeriod_Del.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmOpenTickets.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog4.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog3.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog2.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog1.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWorkPeriod.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRecipeRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRecipe.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmExpiredProductsRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockOUTRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmLowStockRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockInRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockTransferRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockTransfer.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSEBRecord_Unpaid.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWarehouse.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWarehouseType.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSEBRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSplash.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCurrency.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmOpenTicketsRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmNotes1.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmDeliveryPersonRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmOthersSetting.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmNotesMaster.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCamera.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmChangeQty.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomersRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmEmployeeRegistration.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmEmployeesRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmKitchen_Section.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmChangeRate.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSHDRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSTARecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAccountingReport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmActivation.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAvailableTables.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCategory.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmChangePassword.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmItem.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmExpense.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantMaster.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmLogin.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmLogs.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmNotes.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmOption.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSupplier.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSupplierRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPayment.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPaymentRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPrinterSetting.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmProduct.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmProductRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchase.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchaseRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRegistration.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmReport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSKOTFinalBillRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSReport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSqlServerSetting.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSystemInfo.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmTable.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmVoucher.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmVoucherRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Resources.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.search.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.transfare_Form.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbproj.GenerateResource.cache
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbproj.CoreCompileInputs.cache
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbproj.CopyComplete
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.exe
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.pdb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmUpdate.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.FrmWaletName.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptWorkPeriod.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRecipe.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptStockTransferInvoice.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptStockTransfer.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEB.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice1.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSTAInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHDInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHD.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHDInvoice.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSTAInvoice.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptCreditors.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptExpenses.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptMenuItems.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptGeneralDayBook.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptGeneralLedger.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptPurchase.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptPurchaseDayBook.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOS.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSFinalBillKOTInvoice.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTInvoice.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptSupplierLedger.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptTrialBalance.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptVoucher.rpt
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptWorkPeriod.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRecipe.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptStockTransferInvoice.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptStockTransfer.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEB.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice1.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSTAInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHDInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHD.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHDInvoice.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSTAInvoice.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptCreditors.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptExpenses.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptMenuItems.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptGeneralDayBook.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptGeneralLedger.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptPurchase.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptPurchaseDayBook.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOS.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSFinalBillKOTInvoice.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTInvoice.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptSupplierLedger.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptTrialBalance.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptVoucher.vb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TechWiz MobileStorePos.exe.config
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TechWiz MobileStorePos.exe
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TechWiz MobileStorePos.pdb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TechWiz MobileStorePos.xml
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.CrystalReports.Design.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.VSDesigner.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.Web.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\MetroSet UI.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.SqlServer.SqlEnum.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Data.DataSetExtensions.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Data.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Deployment.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Drawing.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Management.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Web.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Web.Services.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Windows.Forms.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Xml.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Xml.Linq.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CRVsPackageLib.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\EnvDTE.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\VSLangProj.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\VsWebSite.Interop.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\EnvDTE80.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\AxShockwaveFlashObjects.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.SqlServer.Dmf.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.SqlServer.ServiceBrokerEnum.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.SqlServer.RegSvrEnum.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.ProjectAggregator.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.VSHelp.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\stdole.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.MSXML.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.xml
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbprojAssemblyReference.cache
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Activaion.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.backupsetting.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.barcode.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.CategroryTempDiscount.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog12.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog11.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog10.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog9.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.FrmRefuse.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.discount_item.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRepairWizard.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.edit_qty_recive.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Edit_transfare.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Form1.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAddFunds.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAddFundsRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmadminloin.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmautoinsert.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmauto_pay.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmBackOffice.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog13.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog15.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog18.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog19.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmchat.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmcon.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog17.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomer.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomersExportImport.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmDatabase.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmDiscountControl.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmEmailSetting.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmExpenseType.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmFreeToppingsList.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmFrontOffice.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmHomeDelivery.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmInstallment_and_term_requests.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMember.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMember2.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberBalance.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberLedger.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberList.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberList2.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMenuItem.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMenuItemsExportImport.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizza.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaMaster.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaPos.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaSize.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaToppings.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPOS.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPrintCard.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchaseEntry.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchase_Return.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRefundMoney.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRefundMoneyRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmReport2.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSKOTRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmrevers.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRPOSCard.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRPOSReport.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRPOSReport_CRViewer.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSendBroadcastSMS.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSetImei.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSettings.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSMSSetting.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockIn_StoreRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockOUT_StoreRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStock_StoreRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStock_Store.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog8.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog7.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog6.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog5.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmTablesList.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmToppingsList.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmUnit.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmUpdate.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.FrmWaletName.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWalletList.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWalletType.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.ItemTempDiscount.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.notification_data.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.payes.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.payment.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.payment_search.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.PromoCode.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.qty_recive.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.recive_items.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.reportsvb.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWorkPeriodReport.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWorkPeriod_Del.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmOpenTickets.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog4.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog3.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog2.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog1.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWorkPeriod.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRecipeRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRecipe.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmExpiredProductsRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockOUTRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmLowStockRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockInRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockTransferRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockTransfer.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSEBRecord_Unpaid.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWarehouse.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWarehouseType.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSEBRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSplash.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCurrency.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmOpenTicketsRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmNotes1.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmDeliveryPersonRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmOthersSetting.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmNotesMaster.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCamera.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmChangeQty.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomersRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmEmployeeRegistration.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmEmployeesRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmKitchen_Section.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmChangeRate.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSHDRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSTARecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAccountingReport.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmActivation.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAvailableTables.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCategory.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmChangePassword.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmItem.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmExpense.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantMaster.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmLogin.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmLogs.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmNotes.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmOption.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSupplier.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSupplierRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPayment.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPaymentRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPrinterSetting.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmProduct.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmProductRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchase.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchaseRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRegistration.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmReport.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSKOTFinalBillRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSReport.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSqlServerSetting.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSystemInfo.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmTable.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmVoucher.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmVoucherRecord.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Resources.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.search.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.transfare_Form.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbproj.GenerateResource.cache
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbproj.CoreCompileInputs.cache
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbproj.CopyComplete
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.exe
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.xml
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.pdb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptWorkPeriod.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRecipe.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptStockTransferInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptStockTransfer.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEB.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice1.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSTAInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHDInvoice_Kitchen.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHD.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHDInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSTAInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptCreditors.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptExpenses.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptMenuItems.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptGeneralDayBook.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptGeneralLedger.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptPurchase.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptPurchaseDayBook.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOS.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSFinalBillKOTInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTInvoice.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptSupplierLedger.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptTrialBalance.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptVoucher.rpt
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptWorkPeriod.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTUpdatedInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRecipe.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptStockTransferInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptStockTransfer.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEB.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice1.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSEBInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSTAInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHDInvoice_Kitchen.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHD.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSHDInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSTAInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptCreditors.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptExpenses.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptMenuItems.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptGeneralDayBook.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptGeneralLedger.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptPurchase.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptPurchaseDayBook.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOS.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSFinalBillKOTInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptRestaurantPOSKOTInvoice.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptSupplierLedger.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptTrialBalance.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\rptVoucher.vb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TechWiz MobileStorePos.exe.config
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TechWiz MobileStorePos.exe
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TechWiz MobileStorePos.pdb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\TechWiz MobileStorePos.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.CrystalReports.Design.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.VSDesigner.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.Web.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\MetroSet UI.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.SqlServer.SqlEnum.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Data.DataSetExtensions.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Data.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Deployment.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Drawing.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Management.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Web.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Web.Services.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Windows.Forms.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Xml.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\System.Xml.Linq.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\CRVsPackageLib.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\EnvDTE.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\VSLangProj.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\VsWebSite.Interop.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\EnvDTE80.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\AxShockwaveFlashObjects.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.SqlServer.Dmf.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.SqlServer.ServiceBrokerEnum.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.SqlServer.RegSvrEnum.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.ProjectAggregator.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.VSHelp.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\stdole.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.MSXML.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbprojAssemblyReference.cache
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Activaion.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.backupsetting.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.barcode.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.CategroryTempDiscount.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog12.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog11.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog10.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog9.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.FrmRefuse.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.discount_item.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRepairWizard.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.edit_qty_recive.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Edit_transfare.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Form1.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAddFunds.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAddFundsRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmadminloin.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmautoinsert.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmauto_pay.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmBackOffice.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog13.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog15.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog18.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog19.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmchat.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmcon.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog17.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomer.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomersExportImport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmDatabase.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmDiscountControl.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmEmailSetting.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmExpenseType.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmFreeToppingsList.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmFrontOffice.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmHomeDelivery.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmInstallment_and_term_requests.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMember.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMember2.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberBalance.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberLedger.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberList.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMemberList2.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMenuItem.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmMenuItemsExportImport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizza.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaMaster.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaPos.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaSize.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPizzaToppings.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPOS.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPrintCard.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchaseEntry.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchase_Return.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRefundMoney.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRefundMoneyRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmReport2.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSKOTRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmrevers.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRPOSCard.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRPOSReport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRPOSReport_CRViewer.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSendBroadcastSMS.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSetImei.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSettings.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSMSSetting.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockIn_StoreRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockOUT_StoreRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStock_StoreRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStock_Store.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog8.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog7.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog6.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog5.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmTablesList.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmToppingsList.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmUnit.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmUpdate.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.FrmWaletName.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWalletList.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWalletType.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.ItemTempDiscount.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.notification_data.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.payes.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.payment.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.payment_search.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.PromoCode.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.qty_recive.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.recive_items.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.reportsvb.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWorkPeriodReport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWorkPeriod_Del.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmOpenTickets.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog4.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog3.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog2.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomDialog1.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWorkPeriod.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRecipeRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRecipe.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmExpiredProductsRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockOUTRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmLowStockRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockInRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockTransferRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmStockTransfer.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSEBRecord_Unpaid.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWarehouse.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmWarehouseType.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSEBRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSplash.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCurrency.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmOpenTicketsRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmNotes1.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmDeliveryPersonRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmOthersSetting.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmNotesMaster.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCamera.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmChangeQty.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCustomersRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmEmployeeRegistration.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmEmployeesRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmKitchen_Section.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmChangeRate.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSHDRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSTARecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAccountingReport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmActivation.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAvailableTables.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmCategory.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmChangePassword.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmItem.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmExpense.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantMaster.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmLogin.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmLogs.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmNotes.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmOption.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSupplier.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSupplierRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPayment.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPaymentRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPrinterSetting.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmProduct.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmProductRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchase.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchaseRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRegistration.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmReport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSKOTFinalBillRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmRestaurantPOSReport.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSqlServerSetting.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmSystemInfo.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmTable.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmVoucher.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmVoucherRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Resources.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.search.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.transfare_Form.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbproj.GenerateResource.cache
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbproj.CoreCompileInputs.cache
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbproj.CopyComplete
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.exe
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.pdb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmAttend.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmEmployeeAddFunds.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmEmployeeAddFundsRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmEmployeeLedger.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.Home.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.login.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\Guna.UI2.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.frmPurchase_ReturnRecord.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_MobileStorePos.start.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbprojAssemblyReference.cache
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.Activaion.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.backupsetting.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.barcode.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.CategroryTempDiscount.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog12.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog11.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog10.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog9.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.FrmRefuse.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.discount_item.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmAttend.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmEmployeeAddFunds.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmEmployeeAddFundsRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmEmployeeLedger.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPurchase_ReturnRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRepairWizard.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.edit_qty_recive.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.Edit_transfare.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.Form1.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmAddFunds.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmAddFundsRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmadminloin.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmautoinsert.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmauto_pay.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmBackOffice.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog13.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog15.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog18.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog19.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmchat.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmcon.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog17.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomer.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomersExportImport.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmDatabase.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmDiscountControl.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmEmailSetting.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmExpenseType.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmFreeToppingsList.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmFrontOffice.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmHomeDelivery.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmInstallment_and_term_requests.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmMember.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmMember2.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmMemberBalance.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmMemberLedger.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmMemberList.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmMemberList2.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmMenuItem.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmMenuItemsExportImport.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPizza.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPizzaMaster.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPizzaPos.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPizzaSize.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPizzaToppings.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPOS.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPrintCard.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPurchaseEntry.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPurchase_Return.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRefundMoney.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRefundMoneyRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmReport2.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRestaurantPOSKOTRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmrevers.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRPOSCard.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRPOSReport.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRPOSReport_CRViewer.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmSendBroadcastSMS.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmSetImei.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmSettings.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmSMSSetting.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmStockIn_StoreRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmStockOUT_StoreRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmStock_StoreRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmStock_Store.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog8.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog7.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog6.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog5.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmTablesList.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmToppingsList.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmUnit.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmUpdate.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.FrmWaletName.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmWalletList.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmWalletType.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.Home.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.ItemTempDiscount.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.login.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.notification_data.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.payes.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.payment.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.payment_search.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.PromoCode.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.qty_recive.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.recive_items.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.reportsvb.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmWorkPeriodReport.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmWorkPeriod_Del.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmOpenTickets.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog4.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog3.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog2.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomDialog1.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmWorkPeriod.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRecipeRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRecipe.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmExpiredProductsRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmStockOUTRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmLowStockRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmStockInRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmStockTransferRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmStockTransfer.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRestaurantPOSEBRecord_Unpaid.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmWarehouse.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmWarehouseType.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRestaurantPOSEBRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmSplash.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCurrency.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmOpenTicketsRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmNotes1.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmDeliveryPersonRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmOthersSetting.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmNotesMaster.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCamera.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmChangeQty.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCustomersRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmEmployeeRegistration.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmEmployeesRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmKitchen_Section.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmChangeRate.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRestaurantPOSHDRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRestaurantPOSTARecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmAccountingReport.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmActivation.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmAvailableTables.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmCategory.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmChangePassword.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmItem.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmExpense.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRestaurantMaster.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmLogin.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmLogs.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmNotes.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmOption.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmSupplier.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmSupplierRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPayment.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPaymentRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPrinterSetting.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmProduct.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmProductRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPurchase.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmPurchaseRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRegistration.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmReport.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRestaurantPOSKOTFinalBillRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmRestaurantPOSReport.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmSqlServerSetting.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmSystemInfo.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmTable.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmVoucher.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.frmVoucherRecord.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.Resources.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.search.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.start.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz_ResturantPos.transfare_Form.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbproj.GenerateResource.cache
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz MobileStorePos\obj\x86\Debug\TechWiz MobileStorePos.vbproj.CoreCompileInputs.cache

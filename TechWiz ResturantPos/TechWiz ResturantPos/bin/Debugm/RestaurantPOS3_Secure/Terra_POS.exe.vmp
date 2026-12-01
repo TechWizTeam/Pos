@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Document Version="2">
+    <Protection InputFileName="Terra_POS.exe" Options="857032">
+        <Messages />
+        <Folders />
+        <Procedures />
+        <Objects />
+    </Protection>
+    <DLLBox>
+        <Folders />
+    </DLLBox>
+    <Script />
+    <LicenseManager ProductCode="pq2e6xMdbWU=" Algorithm="RSA" Bits="2048" PublicExp="AAEAAQ==" PrivateExp="O0ZPELZAaH5ijB9Fiw3/8oNwSBRlWwuVveMrt20R84wVdx5cEOy5eNThtZVUY8f/nvE0ybh8lDpT5BQ4aso6RGtuUjFq3Mo4p5FExZGz4KLgwbEhKgISb7tkH5BfnaEik7GOk8IkHKbUrjni4GX1rHXXMP6tNkhRuini9Ifk6qNpqn9aAayU9ltz2/kBWvRE6icB6mha/1nb36Bv9Dl9TZ58J2BtiGDO/0sXv73h3oY6agtnUKm03v8i+gvhXeqx6L4PoQvvpjRe0cYeUBsLE2zgg6SAwwwFiVyxdAM3FXw8FDRz8DgXD1rb0ec0oHyVWZ1SPRcBax8CWSezuL4hHQ==" Modulus="74s4o+DjTBW0zdBSP+z6X15lfungAkm7i0MJVsGGfWddxX6jLvGoKQRxwrQ2IbF4srWg23G16YkB+srbUFAlXBMMq46cWMwKMcGGVeH/gA0n5mS6QpKods1PJloPuQnWfwP3buhFkLFUC4hcOcojvvRUJu0LXX4VCNF3DE+FSfAqNh4S4/CE8jBnToZIxUunqf9FHM/TYCGdZsJEX29r8uzxQG1E8+BORvbZVFluuto3ldxYuNeoC2CBuRzz01W5ZlViiqF+c/+31Ckv/nKHvudbg0r43QrCHQY91UVmofea4dCS6wMuaJ3L7WxQQRSihehKlL2odYMUDCFyH9WL7Q==">
+        <License Date="2021-03-08" CustomerName="elegant" SerialNumber="qmuGO0+yuk4dkGFx6Ms23d+n9/hvdKVTWwYbRUdz3MJuMIaA0+wGZqgE7Apk/bHYoQ4uZtEnhe070qg+wsqTpJUULNpMPv8Cvu+WFkkIENQzjf95JTOH+L19TdO5kiuQnuU/RtP6xWNt0UorEQKCBSMuDBdCmtVUxzVPwaBAzrb7CB8Nrglq/5B+yh61ml0thy1LHTT9WdPdEnPt/IUBw1OHR6SHOBs+KVjIwL9M/ivnH9bQjkSBeuFCpD/jPl5HV0DEbcfSZ2v6B9VgYH74gx/h3g2LLV1RppbTqdndgq0HY+Co9gNkWGiV5lDeOMLxjrX69ZuBjnle16rA6TSRBQ==" />
+    </LicenseManager>
+</Document>

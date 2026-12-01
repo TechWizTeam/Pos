@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" GeneratorFunctionsComponentClassName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" UserFunctionsComponentName="QueriesTableAdapter" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="MySettings" AppSettingsPropertyName="RPOS_DB2ConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="RPOS_DB2ConnectionString (MySettings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.ProFy_RPOS.My.MySettings.GlobalReference.Default.RPOS_DB2ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources>
+          <DbSource ConnectionRef="RPOS_DB2ConnectionString (MySettings)" DbObjectName="RPOS_DB2.dbo.Dish" DbObjectType="Table" GenerateShortCommands="true" GeneratorSourceName="ScalarQuery" MethodsParameterType="CLR" Modifier="Public" Name="ScalarQuery" QueryType="Scalar" ScalarCallRetval="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetDataBy" UserSourceName="ScalarQuery">
+            <SelectCommand>
+              <DbCommand CommandType="Text" ModifiedByUser="true">
+                <CommandText>SELECT Dish.DishName, COALESCE(Sum(ReverseData.Rate ), 0) AS SumOfRate, COALESCE(Sum(ReverseData.Quantity),0) AS SumOfQuantity, Avg(RestaurantPOS_OrderedProductBillTA.Rate) AS AvgOfRate, Sum(RestaurantPOS_OrderedProductBillTA.Quantity) AS SumOfQuantity1, Sum(RestaurantPOS_OrderedProductBillTA.Amount) AS SumOfAmount, Sum(Purchase_Join.Qty) AS SumOfQty, Avg(Purchase_Join.Price) AS AvgOfPrice
+FROM ReverseData RIGHT JOIN (((Product INNER JOIN Purchase_Join ON Product.PID = Purchase_Join.ProductID) INNER JOIN Purchase ON Purchase_Join.PurchaseID = Purchase.ST_ID) INNER JOIN ((RestaurantPOS_OrderedProductBillTA INNER JOIN RestaurantPOS_BillingInfoTA ON RestaurantPOS_OrderedProductBillTA.BillID = RestaurantPOS_BillingInfoTA.Id) INNER JOIN Dish ON RestaurantPOS_OrderedProductBillTA.Dish = Dish.DishName) ON Product.ProductName = Dish.DishName) ON ReverseData.Dish = Dish.DishName
+GROUP BY Dish.DishName
+
+</CommandText>
+                <Parameters />
+              </DbCommand>
+            </SelectCommand>
+          </DbSource>
+        </Sources>
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1" msprop:Generator_UserDSName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="DataTable1" msprop:Generator_TableClassName="DataTable1DataTable" msprop:Generator_TableVarName="tableDataTable1" msprop:Generator_RowChangedName="DataTable1RowChanged" msprop:Generator_TablePropName="DataTable1" msprop:Generator_RowDeletingName="DataTable1RowDeleting" msprop:Generator_RowChangingName="DataTable1RowChanging" msprop:Generator_RowEvHandlerName="DataTable1RowChangeEventHandler" msprop:Generator_RowDeletedName="DataTable1RowDeleted" msprop:Generator_RowClassName="DataTable1Row" msprop:Generator_UserTableName="DataTable1" msprop:Generator_RowEvArgName="DataTable1RowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DishName" msprop:Generator_ColumnVarNameInTable="columnDishName" msprop:Generator_ColumnPropNameInRow="DishName" msprop:Generator_ColumnPropNameInTable="DishNameColumn" msprop:Generator_UserColumnName="DishName" type="xs:string" minOccurs="0" />
+              <xs:element name="SumOfRate" msprop:Generator_ColumnVarNameInTable="columnSumOfRate" msprop:Generator_ColumnPropNameInRow="SumOfRate" msprop:Generator_ColumnPropNameInTable="SumOfRateColumn" msprop:Generator_UserColumnName="SumOfRate" type="xs:string" minOccurs="0" />
+              <xs:element name="SumOfQuantity" msprop:Generator_ColumnVarNameInTable="columnSumOfQuantity" msprop:Generator_ColumnPropNameInRow="SumOfQuantity" msprop:Generator_ColumnPropNameInTable="SumOfQuantityColumn" msprop:Generator_UserColumnName="SumOfQuantity" type="xs:string" minOccurs="0" />
+              <xs:element name="AvgOfRate" msprop:Generator_ColumnVarNameInTable="columnAvgOfRate" msprop:Generator_ColumnPropNameInRow="AvgOfRate" msprop:Generator_ColumnPropNameInTable="AvgOfRateColumn" msprop:Generator_UserColumnName="AvgOfRate" type="xs:string" minOccurs="0" />
+              <xs:element name="SumOfQuantity1" msprop:Generator_ColumnVarNameInTable="columnSumOfQuantity1" msprop:Generator_ColumnPropNameInRow="SumOfQuantity1" msprop:Generator_ColumnPropNameInTable="SumOfQuantity1Column" msprop:Generator_UserColumnName="SumOfQuantity1" type="xs:string" minOccurs="0" />
+              <xs:element name="SumOfAmount" msprop:Generator_ColumnVarNameInTable="columnSumOfAmount" msprop:Generator_ColumnPropNameInRow="SumOfAmount" msprop:Generator_ColumnPropNameInTable="SumOfAmountColumn" msprop:Generator_UserColumnName="SumOfAmount" type="xs:string" minOccurs="0" />
+              <xs:element name="SumOfQty" msprop:Generator_ColumnVarNameInTable="columnSumOfQty" msprop:Generator_ColumnPropNameInRow="SumOfQty" msprop:Generator_ColumnPropNameInTable="SumOfQtyColumn" msprop:Generator_UserColumnName="SumOfQty" type="xs:string" minOccurs="0" />
+              <xs:element name="AvgOfPrice" msprop:Generator_ColumnVarNameInTable="columnAvgOfPrice" msprop:Generator_ColumnPropNameInRow="AvgOfPrice" msprop:Generator_ColumnPropNameInTable="AvgOfPriceColumn" msprop:Generator_UserColumnName="AvgOfPrice" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

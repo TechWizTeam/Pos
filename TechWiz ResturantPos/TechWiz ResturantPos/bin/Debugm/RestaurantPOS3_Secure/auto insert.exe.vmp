@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Document Version="2">
+    <Protection InputFileName="auto insert.exe" Options="857032">
+        <Messages />
+        <Folders />
+        <Procedures />
+        <Objects />
+    </Protection>
+    <DLLBox>
+        <Folders />
+    </DLLBox>
+    <Script />
+    <LicenseManager ProductCode="WyJLig1wcCc=" Algorithm="RSA" Bits="2048" PublicExp="AAEAAQ==" PrivateExp="K2rnvuNvGwhNYTYf/0PA733JHVroNkW7E1b1RGRTx16803ix7jZWUyWAhMMX9ngTBSpPQq+foPxFoOBjBx6jXkIiuBBdDOVegxyUOnMb91kpUJKrfBGULR3tJnftPEQU4lrHYULf/FXA6fv2vH0HxWdQSZEY6BBjuQkiJzVxhDBx0NEKVS5yTdL1Prk49en/Jz+/gOB7fUmmXTVk8K9fhnZJAvx+51yCftRP2jKJKhINLq7W8HvS0ZAJnrXus42+eBacgOcMagUsY7spbXv5AHZ7/mbbQSaM2LjtPqOyDANiBDGYPalaBn2kNmeyL3x/vZX5zBWQSVLL7XbL4VLJZQ==" Modulus="w5rCxcDbmQFcwE28D3tiTrYmvGftS91R+SwqFVJhPe/ZLqTrTY9GnLnUkoznRFWNmUkXr9+pAWx31ApGj1A0CS1wHwbmhcDP8q4IrSdo1xGpn6rlfhv8PwnOjmNIj3uuq0tVOnuqmZeGN2EQ/Xq3YVGz4s+8lZtewX0pRg0SERyM7mOW5vk48eE5UJ9fJTnUOd9DHoE75tp1KXf+hytWL4EpOE+waCQVXmb7aiNgOXCAp/Wn1rlhcjtXXV+8rg80pcFUDuNvHqt84Q1cVlfMWRER/q7gME3QQeaHif4lhaeBmaCo/HwvVxJgGmNuP5iRjaIof+kWRf7FbwG4tPO5ZQ==">
+        <License Date="2021-03-08" CustomerName="insert" SerialNumber="Zldor56LfIiY4tgV14hPAw36huFFIeqOvTpjQ9SjAbL4C8BqUckdE/RgYptEiBdaz9hoxSN2RGocqGEdC3dtbjSKC9ora3cBWCXXeBKwHYh7aKCNs2IHGgYdy9eNkdgVhWFFd2PIBjajuCd4lS8JAQJuczXdTIsdBWvaqjHVRWgqJcuhrlarU49PrGDkX7/zhotdsO0b5FJaWuROD5iNQhe1YhiA+1nLr+x6L/9ChW5v3vn6wx7SeY/U0iGpzPnTQvGLNPfAU8giuGlpK7Lg5gTHrGHKyzVgX9z1KZfqoXyYznKsp50U1sy2s1EQIuCCouPa6DYbTynBrCT3+9aRRg==" />
+    </LicenseManager>
+</Document>

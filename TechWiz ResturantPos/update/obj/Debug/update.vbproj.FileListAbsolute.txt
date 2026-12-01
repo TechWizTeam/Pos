@@ -1,0 +1,118 @@
+C:\Users\beso2\source\repos\update\update\bin\Debug\x64\7z.dll
+C:\Users\beso2\source\repos\update\update\bin\Debug\x86\7z.dll
+C:\Users\beso2\source\repos\update\update\bin\Debug\update.exe.config
+C:\Users\beso2\source\repos\update\update\bin\Debug\update.exe
+C:\Users\beso2\source\repos\update\update\bin\Debug\update.pdb
+C:\Users\beso2\source\repos\update\update\bin\Debug\update.xml
+C:\Users\beso2\source\repos\update\update\bin\Debug\SevenZipExtractor.dll
+C:\Users\beso2\source\repos\update\update\bin\Debug\SharpCompress.dll
+C:\Users\beso2\source\repos\update\update\bin\Debug\System.Buffers.dll
+C:\Users\beso2\source\repos\update\update\bin\Debug\System.Memory.dll
+C:\Users\beso2\source\repos\update\update\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\beso2\source\repos\update\update\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\beso2\source\repos\update\update\bin\Debug\System.Text.Encoding.CodePages.dll
+C:\Users\beso2\source\repos\update\update\bin\Debug\System.Buffers.xml
+C:\Users\beso2\source\repos\update\update\bin\Debug\System.Memory.xml
+C:\Users\beso2\source\repos\update\update\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\beso2\source\repos\update\update\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\beso2\source\repos\update\update\bin\Debug\System.Text.Encoding.CodePages.xml
+C:\Users\beso2\source\repos\update\update\obj\Debug\update.vbprojAssemblyReference.cache
+C:\Users\beso2\source\repos\update\update\obj\Debug\update.Resources.resources
+C:\Users\beso2\source\repos\update\update\obj\Debug\update.vbproj.GenerateResource.cache
+C:\Users\beso2\source\repos\update\update\obj\Debug\update.vbproj.CoreCompileInputs.cache
+C:\Users\beso2\source\repos\update\update\obj\Debug\update.vbproj.CopyComplete
+C:\Users\beso2\source\repos\update\update\obj\Debug\update.exe
+C:\Users\beso2\source\repos\update\update\obj\Debug\update.xml
+C:\Users\beso2\source\repos\update\update\obj\Debug\update.pdb
+C:\Users\beso2\source\repos\update\update\bin\Debug\MetroSet UI.dll
+C:\Users\beso2\source\repos\update\update\obj\Debug\update.Update.resources
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\x64\7z.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\x86\7z.dll
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\update.exe.config
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\update.exe
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\update.pdb
+C:\Users\beso2\Desktop\New folder (4)\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\update.xml
+C:\Users\beso2\Desktop\New folder (4)\update\update\obj\Debug\update.vbprojAssemblyReference.cache
+C:\Users\beso2\Desktop\New folder (4)\update\update\obj\Debug\update.Update.resources
+C:\Users\beso2\Desktop\New folder (4)\update\update\obj\Debug\update.Resources.resources
+C:\Users\beso2\Desktop\New folder (4)\update\update\obj\Debug\update.vbproj.GenerateResource.cache
+C:\Users\beso2\Desktop\New folder (4)\update\update\obj\Debug\update.vbproj.CoreCompileInputs.cache
+C:\Users\beso2\Desktop\New folder (4)\update\update\obj\Debug\update.vbproj.CopyComplete
+C:\Users\beso2\Desktop\New folder (4)\update\update\obj\Debug\update.exe
+C:\Users\beso2\Desktop\New folder (4)\update\update\obj\Debug\update.xml
+C:\Users\beso2\Desktop\New folder (4)\update\update\obj\Debug\update.pdb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\x64\7z.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\x86\7z.dll
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\update.exe.config
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\update.exe
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\update.pdb
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\update.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\update\obj\Debug\update.vbprojAssemblyReference.cache
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\update\obj\Debug\update.Update.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\update\obj\Debug\update.Resources.resources
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\update\obj\Debug\update.vbproj.GenerateResource.cache
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\update\obj\Debug\update.vbproj.CoreCompileInputs.cache
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\update\obj\Debug\update.vbproj.CopyComplete
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\update\obj\Debug\update.exe
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\update\obj\Debug\update.xml
+C:\Users\beso2\Desktop\TechWiz MobileStorePos Full Project\TechWiz MobileStorePos\update\obj\Debug\update.pdb
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\x64\7z.dll
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\x86\7z.dll
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\update.exe.config
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\update.exe
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\update.pdb
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz MobileStorePos\TechWiz MobileStorePos\bin\Debug\update.xml
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbprojAssemblyReference.cache
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.Update.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.Resources.resources
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbproj.GenerateResource.cache
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbproj.CoreCompileInputs.cache
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbproj.CopyComplete
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.exe
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.xml
+C:\Users\beso2\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.pdb
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\x64\7z.dll
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\x86\7z.dll
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\update.exe.config
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\update.exe
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\update.pdb
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\update.xml
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbprojAssemblyReference.cache
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.Update.resources
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.Resources.resources
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbproj.GenerateResource.cache
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbproj.CoreCompileInputs.cache
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbproj.CopyComplete
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.exe
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.xml
+D:\New Data 5-2023\Desktop\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.pdb
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\x64\7z.dll
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\x86\7z.dll
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\update.exe.config
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\update.exe
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\update.pdb
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\update.xml
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbprojAssemblyReference.cache
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.Update.resources
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.Resources.resources
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbproj.GenerateResource.cache
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbproj.CoreCompileInputs.cache
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbproj.CopyComplete
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.exe
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.xml
+E:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.pdb
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\x64\7z.dll
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\x86\7z.dll
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\update.exe.config
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\update.exe
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\update.pdb
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\TechWiz ResturantPos\bin\Debug\update.xml
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbprojAssemblyReference.cache
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.Update.resources
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.Resources.resources
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbproj.GenerateResource.cache
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbproj.CoreCompileInputs.cache
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.vbproj.CopyComplete
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.exe
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.xml
+G:\NEW DATA 10-2023\Desktop\Desktop data\TechWiz ResturantPosPos Full Project\TechWiz ResturantPos\update\obj\Debug\update.pdb
